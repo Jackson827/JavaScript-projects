@@ -1,0 +1,30 @@
+body{
+    font-family: Verdana, sans-serif;
+}
+
+h1{
+    color: #5f5fbd;
+}
+
+label{
+    font-size: 150px;
+    color: rgb(46, 46, 77);
+}
+
+.container{
+    text-align: center;
+    padding: 20px;
+}
+
+button{
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 25px;
+    background-color: #bbbbe9;
+    color: #805151;
+}
+
+button:hover{
+    background-color: #7a7aaa;
+    cursor: pointer;
+}
