@@ -1,0 +1,55 @@
+body{
+    font-family: Verdana, sans-serif;
+    padding: 0;
+    margin: none;
+    background-color: #f5e5e5;
+}
+
+.container{
+    text-align: center;
+    box-shadow: 1px 2px 4px 3px rgba(0, 0, 0, 0.5);
+    padding: 30px 40px;
+    margin: 40px auto;
+    max-width: 420px;
+    border-radius: 5px;
+    background-color: rgb(215, 215, 243);
+}
+
+h1{
+    color: blue;
+}
+
+label{
+    font-size: 20px;
+}
+
+#birthday{
+    width: 60%;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 1.5em;
+    color: #008000;
+    margin: 20px;
+}
+
+button{
+    width: 30%;
+    padding: 4px;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: rgb(66, 119, 199);
+    color: white;
+}
+
+button:hover{
+    background-color: rgb(69, 69, 190);
+    font-size: 19px;
+    cursor: pointer;
+}
+
+p{
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(26, 128, 5);
+}
