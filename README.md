@@ -15,6 +15,5 @@ This project is part of the journey to master JavaScript by building real-world 
 ## 👤 Author
 
 Jackson Matongo
-GitHub-username: jackson827
 
 ⭐ Feel free to explore and give feedback!
