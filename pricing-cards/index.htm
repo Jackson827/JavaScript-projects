@@ -7,11 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="cards">
+    <section class="pricing">
         <h1>Upgrade your plan</h1>
         
         <div class="card-container">
-            <article id="basicCard">
+
+            <!-- Basic -->
+            <article class="card">
                 <header class="card-header">
                     <h2>Basic</h2>
                     <p>Start listing your properties with ease</p>
@@ -28,11 +30,12 @@
                     <li>No analytics dashboard</li>
                 </ul>
 
-                <button type="button">Start listing</button>
+                <button type="button" class="btn">Start listing</button>
             
             </article>
             
-            <article id="proCard">
+            <!-- Pro -->
+            <article class="card card--pro">
                 <header class="card-header">
                     <h2>Pro</h2>
                     <span class="badge">Most popular</span>
@@ -51,11 +54,12 @@
                     <li>Limited analystics</li>
                 </ul>
                 
-                <button type="button" aria-label="Upgrade to Pro">Upgrade to Pro</button>
+                <button type="button" class="btn btn--pro" aria-label="Upgrade to Pro">Upgrade to Pro</button>
             
             </article>
             
-            <article id="PremiumCard">
+            <!-- Premium -->
+            <article class="card">
                 <header class="card-header">
                     <h2>Premium</h2>
                     <p>Unlock the complete real estate experience</p>
@@ -76,7 +80,7 @@
                     <li>Lead notifications (email / SMS)</li>
                 </ul>
                 
-                <button type="button">Go Premium</button>
+                <button type="button" class="btn">Go Premium</button>
             
             </article> 
         </div>
